@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- F2 : Morpion -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fond"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/titre_morpion"
+            android:textColor="@color/texte_titre"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <!-- Sélecteur de mode -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/mode_label"
+            android:textSize="16sp" />
+
+        <RadioGroup
+            android:id="@+id/rgMode"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/rbOrdinateur"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:text="@string/mode_ordi" />
+
+            <RadioButton
+                android:id="@+id/rbDeuxJoueurs"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:text="@string/mode_deux" />
+        </RadioGroup>
+
+        <!-- Indicateur de tour / statut -->
+        <TextView
+            android:id="@+id/tvStatut"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="12dp"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <!-- Grille 3x3 -->
+        <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:stretchColumns="*">
+
+            <TableRow android:layout_height="100dp">
+                <Button android:id="@+id/btn0" style="@style/CaseMorpion" />
+                <Button android:id="@+id/btn1" style="@style/CaseMorpion" />
+                <Button android:id="@+id/btn2" style="@style/CaseMorpion" />
+            </TableRow>
+
+            <TableRow android:layout_height="100dp">
+                <Button android:id="@+id/btn3" style="@style/CaseMorpion" />
+                <Button android:id="@+id/btn4" style="@style/CaseMorpion" />
+                <Button android:id="@+id/btn5" style="@style/CaseMorpion" />
+            </TableRow>
+
+            <TableRow android:layout_height="100dp">
+                <Button android:id="@+id/btn6" style="@style/CaseMorpion" />
+                <Button android:id="@+id/btn7" style="@style/CaseMorpion" />
+                <Button android:id="@+id/btn8" style="@style/CaseMorpion" />
+            </TableRow>
+        </TableLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnNouvellePartie"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:text="@string/nouvelle_partie" />
+
+            <Button
+                android:id="@+id/btnMenu"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:text="@string/retour_menu" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

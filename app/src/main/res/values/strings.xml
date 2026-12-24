@@ -1,0 +1,88 @@
+<resources>
+    <string name="app_name">Mini-Jeux</string>
+
+    <!-- Menu principal (F1) -->
+    <string name="titre_menu">Mini-Jeux</string>
+    <string name="sous_titre_menu">Choisissez un jeu</string>
+    <string name="btn_morpion">Morpion</string>
+    <string name="btn_devinettes">Devinettes</string>
+    <string name="btn_logique">Jeux de logique</string>
+    <string name="btn_regles">Règles</string>
+    <string name="btn_quitter">Quitter</string>
+    <string name="titre_regles">Règles des jeux</string>
+    <string name="texte_regles">MORPION\n• Grille 3x3. X et O jouent chacun leur tour.\n• Le premier à aligner 3 symboles (ligne, colonne ou diagonale) gagne.\n• Si les 9 cases sont remplies sans gagnant : match nul.\n\nDEVINETTES\n• Une question est posée, saisissez votre réponse.\n• Vous pouvez demander un indice.\n• Le nombre d\'essais est limité.\n\nJEUX DE LOGIQUE\n• Suite logique : 5 suites de nombres, trouvez le terme suivant (2 points par bonne réponse, victoire à partir de 3).\n• Mémoire de paires : retournez 2 cartes à la fois et retrouvez les 6 paires. Moins vous faites de coups, plus le score est élevé.</string>
+    <string name="btn_ok">OK</string>
+
+    <!-- Morpion (F2) -->
+    <string name="titre_morpion">Morpion</string>
+    <string name="mode_label">Mode de jeu</string>
+    <string name="mode_deux">À deux</string>
+    <string name="mode_ordi">Contre l\'ordinateur</string>
+    <string name="tour_joueur">Tour du joueur %1$s</string>
+    <string name="tour_vous">À vous de jouer (X)</string>
+    <string name="victoire_joueur">Le joueur %1$s a gagné !</string>
+    <string name="victoire_vous">Vous avez gagné !</string>
+    <string name="defaite_ordi">L\'ordinateur a gagné</string>
+    <string name="match_nul">Match nul</string>
+    <string name="case_occupee">Case déjà occupée !</string>
+    <string name="partie_terminee">La partie est terminée</string>
+    <string name="nouvelle_partie">Nouvelle partie</string>
+    <string name="retour_menu">Menu</string>
+    <string name="rejouer_toast">Nouvelle partie de %1$s</string>
+
+    <!-- Devinettes (F3) -->
+    <string name="titre_devinettes">Devinettes</string>
+    <string name="hint_reponse">Votre réponse</string>
+    <string name="btn_valider">Valider</string>
+    <string name="btn_indice">Indice</string>
+    <string name="nouvelle_devinette">Nouvelle devinette</string>
+    <string name="essais_restants">Essais restants : %1$d</string>
+    <string name="indice_prefixe">Indice : %1$s</string>
+    <string name="saisie_obligatoire">Entrez une réponse.</string>
+    <string name="reponse_correcte">Bonne réponse !</string>
+    <string name="reponse_incorrecte">Réponse incorrecte. Il reste %1$d essai(s).</string>
+    <string name="essais_epuises">Essais épuisés</string>
+    <string name="bonne_reponse_details">Bonne réponse : %1$s</string>
+    <string name="reponse_attendue">Réponse attendue : %1$s</string>
+    <string name="partie_terminee_devinette">La partie est terminée</string>
+
+    <!-- Jeux de logique (F4) -->
+    <string name="titre_logique">Jeux de logique</string>
+    <string name="mode_suite">Suite logique</string>
+    <string name="mode_memoire">Mémoire de paires</string>
+    <string name="consigne_suite">Trouvez le terme suivant :</string>
+    <string name="hint_suite">Votre nombre</string>
+    <string name="statut_suite">Suite %1$d / %2$d — Bonnes réponses : %3$d</string>
+    <string name="statut_memoire">Coups : %1$d — Paires : %2$d / %3$d</string>
+    <string name="suite_correcte">Bonne réponse !</string>
+    <string name="suite_incorrecte">Raté ! La réponse était %1$d</string>
+    <string name="suite_details">Bonnes réponses : %1$d / %2$d</string>
+    <string name="suite_finie">Suites terminées : %1$d / %2$d</string>
+    <string name="memoire_finie">Bravo, toutes les paires sont trouvées !</string>
+    <string name="memoire_details">Paires trouvées en %1$d coups</string>
+    <string name="carte_cachee">?</string>
+
+    <!-- Résultat (F5) -->
+    <string name="titre_resultat">Résultat</string>
+    <string name="jeu_resultat">Jeu : %1$s</string>
+    <string name="resultat_partie">Résultat : %1$s</string>
+    <string name="score_partie">Score : %1$d points</string>
+    <string name="btn_rejouer">Rejouer</string>
+    <string name="btn_menu">Menu</string>
+
+    <!-- Points et base de données -->
+    <string name="nom_defaut">Joueur</string>
+    <string name="hint_nom">Votre nom</string>
+    <string name="btn_scores">Mes scores</string>
+    <string name="titre_scores">Scores</string>
+    <string name="total_joueur">%1$s : %2$d points</string>
+    <string name="points_non_comptes">Partie à deux : aucun point ajouté</string>
+    <string name="aucune_partie">Aucune partie enregistrée</string>
+    <string name="btn_tout_effacer">Tout effacer</string>
+    <string name="titre_modifier">Nom du joueur</string>
+    <string name="btn_modifier">Modifier</string>
+    <string name="btn_supprimer">Supprimer</string>
+    <string name="btn_annuler">Annuler</string>
+    <string name="confirmer_suppression">Supprimer cette partie ?</string>
+    <string name="confirmer_tout_effacer">Supprimer toutes les parties ?</string>
+</resources>

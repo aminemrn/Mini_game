@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="fond">#FFF3F6FB</color>
+    <color name="texte_titre">#FF1F4E79</color>
+    <color name="couleur_x">#FF1E88E5</color>
+    <color name="couleur_o">#FFE53935</color>
+    <color name="case_fond">#FFFFFFFF</color>
+    <color name="carte_cachee">#FF1F4E79</color>
+    <color name="carte_trouvee">#FFC8E6C9</color>
+</resources>
